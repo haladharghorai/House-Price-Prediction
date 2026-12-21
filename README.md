@@ -1,6 +1,6 @@
 # House-Price-Prediction
 
-A machine learning project that explores the King County house sales dataset and predicts residential property prices using Linear Regression and Gradient Boosting Regressor.
+A machine learning project that explores the  house sales dataset and predicts residential property prices using Linear Regression and Gradient Boosting Regressor.
 
 Overview
 
